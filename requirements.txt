@@ -1,0 +1,8 @@
+# Developed and tested with Python 3.10.
+numpy
+scipy
+scikit-learn
+pandas
+matplotlib
+torch
+pyreadr

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+results/
+data/
+*.pdf
+.DS_Store
+*.egg-info/
