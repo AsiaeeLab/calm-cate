@@ -48,6 +48,33 @@ Developed and tested with Python 3.10.
 pip install -r requirements.txt
 ```
 
+## Reproduction notebooks
+
+Guided Jupyter notebooks in [`notebooks/`](notebooks/) walk through every table
+and figure step by step, calling the package's own functions with commentary.
+Each notebook loads a **precomputed** result that ships in `results/`, so it
+reproduces the paper's numbers the moment you open it — no re-run required — and
+also shows the exact script and environment variables that regenerate that
+result.
+
+| Notebook | Paper artifacts |
+|---|---|
+| `00_setup_and_overview.ipynb` | orientation, the eight estimators, an end-to-end sanity demo |
+| `01_synthetic_experiments.ipynb` | Table 1, Figure 1, and the baseline + nonlinear appendix figures |
+| `02_ihdp_benchmark.ipynb` | the IHDP benchmark figure |
+| `03_realdata_gps.ipynb` | the GPS real-data table |
+| `04_realdata_star.ipynb` | the STAR real-data table |
+| `05_diagnostics_proxy_and_lipschitz.ipynb` | the alignment-proxy figure and the Lipschitz table |
+
+> Exception: notebook `03` (GPS) ships **no** precomputed results — the Greenlight cohort is under a
+> data-use agreement. It regenerates its table locally from your own licensed `GPS_CLEAN_DIR`
+> extract; every other notebook renders from shipped results on open.
+
+```bash
+pip install notebook
+jupyter notebook notebooks/
+```
+
 ## Reproducing the results
 
 By default all output lands under `./results` (tables in `results/tables`,
